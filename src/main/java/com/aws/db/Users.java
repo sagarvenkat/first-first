@@ -33,7 +33,6 @@ public class Users {
 	public int getAge() {
 		return age;
 	}
-	
 	public void setAge(int u) {
 		age = u;
 	}
